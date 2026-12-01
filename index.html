@@ -1,11 +1,342 @@
 <!doctype html>
 <html lang="zh-CN">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#f5f1e8"><title>观看的方法｜艺术史关键词</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#f5f1e8">
+<title>观看的方法｜艺术史关键词</title>
 <style>
 @import url('https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;500;600;700&family=Manrope:wght@400;500;600;700&display=swap');
-:root{--paper:#f5f1e8;--ink:#252720;--muted:#77786e;--line:#d9d5c9;--orange:#c75937;--green:#566b57;--serif:'Noto Serif SC','Songti SC',serif;--sans:'Manrope','PingFang SC',sans-serif}*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans)}.shell{max-width:1240px;margin:auto;padding:0 56px}.top{height:75px;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;font-size:12px;letter-spacing:.08em}.brand{font-weight:700}.brand i{color:var(--orange);font-style:normal}.top-note{color:var(--muted)}.hero{padding:72px 0 45px;display:grid;grid-template-columns:1.3fr .7fr;gap:60px;align-items:end}.eyebrow{text-transform:uppercase;letter-spacing:.19em;color:var(--orange);font-size:10px;font-weight:700}.hero h1{font-family:var(--serif);font-size:clamp(44px,7vw,82px);font-weight:500;line-height:1.15;letter-spacing:-.06em;margin:20px 0 17px}.hero h1 span{color:var(--orange)}.intro{font-family:var(--serif);font-size:16px;color:#63645c;line-height:1.9;max-width:640px;margin:0}.hero-aside{border-left:1px solid var(--line);padding:8px 0 8px 28px;color:var(--muted);font-family:var(--serif);font-size:13px;line-height:2}.hero-aside strong{display:block;font-family:var(--sans);font-size:11px;letter-spacing:.1em;color:var(--ink);margin-bottom:9px}.tools{display:flex;gap:12px;align-items:center;border-top:1px solid var(--line);padding:21px 0 18px}.search-wrap{position:relative;flex:1;max-width:370px}.search-wrap span{position:absolute;left:14px;top:10px;color:#85857b;font-size:15px}.search{width:100%;background:transparent;border:1px solid #c8c5ba;padding:12px 15px 12px 40px;font:12px var(--sans);outline:none}.search:focus{border-color:var(--orange)}.filters{display:flex;gap:6px;flex-wrap:wrap}.filter{border:1px solid transparent;background:transparent;padding:9px 13px;color:#77786e;font:11px var(--sans);cursor:pointer}.filter:hover,.filter.active{border-color:var(--ink);color:var(--ink)}.count{margin-left:auto;color:var(--muted);font-size:11px;white-space:nowrap}.layout{display:grid;grid-template-columns:1fr 295px;gap:52px;padding:12px 0 76px}.section-head{display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--ink);padding:10px 0 13px;margin-bottom:0}.section-head h2{font:500 17px var(--serif);margin:0}.section-head span{color:var(--muted);font-size:10px;letter-spacing:.08em}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:22px}.card{min-height:190px;border-bottom:1px solid var(--line);padding:24px 4px 24px 0;cursor:pointer;transition:padding .2s}.card:hover{padding-left:8px}.card-top{display:flex;align-items:center;justify-content:space-between;margin-bottom:13px}.category{font-size:9px;letter-spacing:.12em;color:var(--green);text-transform:uppercase}.num{font-size:10px;color:#aaa99f}.card h3{font:600 23px var(--serif);margin:0 0 7px;letter-spacing:-.04em}.english{font-size:10px;color:#96958b;letter-spacing:.07em}.card p{font:13px/1.85 var(--serif);color:#6e6e65;margin:14px 0 0;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}.detail{position:sticky;top:24px;align-self:start;border-top:2px solid var(--orange);padding-top:18px}.detail-label{font-size:9px;letter-spacing:.17em;color:var(--orange);font-weight:700}.detail h2{font:500 31px var(--serif);margin:16px 0 4px;letter-spacing:-.04em}.detail .en{font-size:10px;color:#929187;letter-spacing:.07em}.detail .category-line{border-top:1px solid var(--line);margin-top:20px;padding-top:14px;font-size:10px;color:var(--green);letter-spacing:.1em}.detail p{font:14px/2.05 var(--serif);color:#5f6058;margin:15px 0}.detail .question{border-left:2px solid var(--orange);padding-left:14px;color:#31332d;font-size:13px}.detail .hint{font-size:10px;color:#a19f94;margin-top:26px}.empty{grid-column:1/-1;padding:50px 0;color:var(--muted);font-family:var(--serif)}footer{border-top:1px solid var(--line);padding:21px 0 35px;display:flex;justify-content:space-between;color:#99988d;font-size:10px}.mobile-detail{display:none}
+:root {
+  --paper:#f5f1e8;
+  --ink:#252720;
+  --muted:#77786e;
+  --line:#d9d5c9;
+  --orange:#c75937;
+  --green:#566b57;
+  --serif:'Noto Serif SC','Songti SC',serif;
+  --sans:'Manrope','PingFang SC',sans-serif
+}
+
+* {
+  box-sizing:border-box
+}
+
+body {
+  margin:0;
+  background:var(--paper);
+  color:var(--ink);
+  font-family:var(--sans)
+}
+
+.shell {
+  max-width:1240px;
+  margin:auto;
+  padding:0 56px
+}
+
+.top {
+  height:75px;
+  border-bottom:1px solid var(--line);
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  font-size:12px;
+  letter-spacing:.08em
+}
+
+.brand {
+  font-weight:700
+}
+
+.brand i {
+  color:var(--orange);
+  font-style:normal
+}
+
+.top-note {
+  color:var(--muted)
+}
+
+.hero {
+  padding:72px 0 45px;
+  display:grid;
+  grid-template-columns:1.3fr .7fr;
+  gap:60px;
+  align-items:end
+}
+
+.eyebrow {
+  text-transform:uppercase;
+  letter-spacing:.19em;
+  color:var(--orange);
+  font-size:10px;
+  font-weight:700
+}
+
+.hero h1 {
+  font-family:var(--serif);
+  font-size:clamp(44px,7vw,82px);
+  font-weight:500;
+  line-height:1.15;
+  letter-spacing:-.06em;
+  margin:20px 0 17px
+}
+
+.hero h1 span {
+  color:var(--orange)
+}
+
+.intro {
+  font-family:var(--serif);
+  font-size:16px;
+  color:#63645c;
+  line-height:1.9;
+  max-width:640px;
+  margin:0
+}
+
+.hero-aside {
+  border-left:1px solid var(--line);
+  padding:8px 0 8px 28px;
+  color:var(--muted);
+  font-family:var(--serif);
+  font-size:13px;
+  line-height:2
+}
+
+.hero-aside strong {
+  display:block;
+  font-family:var(--sans);
+  font-size:11px;
+  letter-spacing:.1em;
+  color:var(--ink);
+  margin-bottom:9px
+}
+
+.tools {
+  display:flex;
+  gap:12px;
+  align-items:center;
+  border-top:1px solid var(--line);
+  padding:21px 0 18px
+}
+
+.search-wrap {
+  position:relative;
+  flex:1;
+  max-width:370px
+}
+
+.search-wrap span {
+  position:absolute;
+  left:14px;
+  top:10px;
+  color:#85857b;
+  font-size:15px
+}
+
+.search {
+  width:100%;
+  background:transparent;
+  border:1px solid #c8c5ba;
+  padding:12px 15px 12px 40px;
+  font:12px var(--sans);
+  outline:none
+}
+
+.search:focus {
+  border-color:var(--orange)
+}
+
+.filters {
+  display:flex;
+  gap:6px;
+  flex-wrap:wrap
+}
+
+.filter {
+  border:1px solid transparent;
+  background:transparent;
+  padding:9px 13px;
+  color:#77786e;
+  font:11px var(--sans);
+  cursor:pointer
+}
+
+.filter:hover,.filter.active {
+  border-color:var(--ink);
+  color:var(--ink)
+}
+
+.count {
+  margin-left:auto;
+  color:var(--muted);
+  font-size:11px;
+  white-space:nowrap
+}
+
+.layout {
+  display:grid;
+  grid-template-columns:1fr 295px;
+  gap:52px;
+  padding:12px 0 76px
+}
+
+.section-head {
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  border-bottom:1px solid var(--ink);
+  padding:10px 0 13px;
+  margin-bottom:0
+}
+
+.section-head h2 {
+  font:500 17px var(--serif);
+  margin:0
+}
+
+.section-head span {
+  color:var(--muted);
+  font-size:10px;
+  letter-spacing:.08em
+}
+
+.grid {
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  column-gap:22px
+}
+
+.card {
+  min-height:190px;
+  border-bottom:1px solid var(--line);
+  padding:24px 4px 24px 0;
+  cursor:pointer;
+  transition:padding .2s
+}
+
+.card:hover {
+  padding-left:8px
+}
+
+.card-top {
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  margin-bottom:13px
+}
+
+.category {
+  font-size:9px;
+  letter-spacing:.12em;
+  color:var(--green);
+  text-transform:uppercase
+}
+
+.num {
+  font-size:10px;
+  color:#aaa99f
+}
+
+.card h3 {
+  font:600 23px var(--serif);
+  margin:0 0 7px;
+  letter-spacing:-.04em
+}
+
+.english {
+  font-size:10px;
+  color:#96958b;
+  letter-spacing:.07em
+}
+
+.card p {
+  font:13px/1.85 var(--serif);
+  color:#6e6e65;
+  margin:14px 0 0;
+  display:-webkit-box;
+  -webkit-line-clamp:2;
+  -webkit-box-orient:vertical;
+  overflow:hidden
+}
+
+.detail {
+  position:sticky;
+  top:24px;
+  align-self:start;
+  border-top:2px solid var(--orange);
+  padding-top:18px
+}
+
+.detail-label {
+  font-size:9px;
+  letter-spacing:.17em;
+  color:var(--orange);
+  font-weight:700
+}
+
+.detail h2 {
+  font:500 31px var(--serif);
+  margin:16px 0 4px;
+  letter-spacing:-.04em
+}
+
+.detail .en {
+  font-size:10px;
+  color:#929187;
+  letter-spacing:.07em
+}
+
+.detail .category-line {
+  border-top:1px solid var(--line);
+  margin-top:20px;
+  padding-top:14px;
+  font-size:10px;
+  color:var(--green);
+  letter-spacing:.1em
+}
+
+.detail p {
+  font:14px/2.05 var(--serif);
+  color:#5f6058;
+  margin:15px 0
+}
+
+.detail .question {
+  border-left:2px solid var(--orange);
+  padding-left:14px;
+  color:#31332d;
+  font-size:13px
+}
+
+.detail .hint {
+  font-size:10px;
+  color:#a19f94;
+  margin-top:26px
+}
+
+.empty {
+  grid-column:1/-1;
+  padding:50px 0;
+  color:var(--muted);
+  font-family:var(--serif)
+}
+
+footer {
+  border-top:1px solid var(--line);
+  padding:21px 0 35px;
+  display:flex;
+  justify-content:space-between;
+  color:#99988d;
+  font-size:10px
+}
+
+.mobile-detail {
+  display:none
+}
+
 @media (max-width: 850px) {
   .shell {
     padding: 0 28px;
@@ -33,6 +364,7 @@
   .grid {
     grid-template-columns: repeat(2, 1fr);
   }
+
 }
 
 @media (max-width: 570px) {
@@ -99,36 +431,323 @@
     gap: 20px;
     line-height: 1.7;
   }
+
 }
 </style>
 <style>
-@media(max-width:850px){.detail{display:none;position:fixed;z-index:11;top:50%;left:20px;right:20px;transform:translateY(-50%);max-height:82vh;overflow:auto;background:var(--paper);border:1px solid var(--line);border-top:3px solid var(--orange);padding:20px 22px 24px;box-shadow:0 18px 60px #25272033}.mobile-detail-open:before{content:"";position:fixed;inset:0;background:#25272088;z-index:10}.mobile-detail-open .detail{display:block}.detail-close{display:block;float:right;border:1px solid var(--line);background:transparent;padding:7px 10px;color:var(--muted);font:11px var(--sans);cursor:pointer}}
-.detail-close{display:none}
+@media(max-width:850px) {
+  .detail {
+    display:none;
+    position:fixed;
+    z-index:11;
+    top:50%;
+    left:20px;
+    right:20px;
+    transform:translateY(-50%);
+    max-height:82vh;
+    overflow:auto;
+    background:var(--paper);
+    border:1px solid var(--line);
+    border-top:3px solid var(--orange);
+    padding:20px 22px 24px;
+    box-shadow:0 18px 60px #25272033
+  }
+
+  .mobile-detail-open:before {
+    content:"";
+    position:fixed;
+    inset:0;
+    background:#25272088;
+    z-index:10
+  }
+
+  .mobile-detail-open .detail {
+    display:block
+  }
+
+  .detail-close {
+    display:block;
+    float:right;
+    border:1px solid var(--line);
+    background:transparent;
+    padding:7px 10px;
+    color:var(--muted);
+    font:11px var(--sans);
+    cursor:pointer
+  }
+
+}
+
+
+
+.detail-close {
+  display: none;
+}
+
+@media (max-width: 850px) {
+  .detail-close {
+    display: block;
+  }
+
+}
 </style></head>
-<body><div class="shell"><header class="top"><div class="brand">FIELDNOTES <i>／</i> 观看的方法</div><div class="top-note">一份开放的艺术史词汇表　·　VOL. 01</div></header>
-<section class="hero"><div><div class="eyebrow">A POCKET GUIDE TO ART HISTORY</div><h1>观看<span>，</span><br>从词语开始。</h1><p class="intro">艺术史不只是作品与年代的排列，也是一组帮助我们观看、描述和讨论图像的概念。这里收录一些入门关键词，邀你从一个词，进入更广阔的视觉世界。</p></div><aside class="hero-aside"><strong>如何使用这份词表</strong>点击词条阅读解释；用分类或搜索找到感兴趣的概念。每个词条都留有一个问题，帮助你把概念带回到具体作品中。</aside></section>
-<section class="tools"><label class="search-wrap"><span>⌕</span><input class="search" id="search" placeholder="搜索关键词、英文或释义…" autocomplete="off"></label><nav class="filters" id="filters"></nav><div class="count" id="count"></div></section>
-<main class="layout"><section><div class="section-head"><h2>关键词索引</h2><span>KEYWORD INDEX / 01—12</span></div><div class="grid" id="grid"></div></section><aside class="detail" id="detail"></aside></main>
-<footer><span>FIELDNOTES　／　艺术史入门词汇</span><span>概念总在变化，观看也是。</span></footer></div>
+<body>
+<div class="shell">
+<header class="top">
+<div class="brand">FIELDNOTES <i>／</i> 观看的方法</div>
+<div class="top-note">一份开放的艺术史词汇表　·　VOL. 01</div>
+</header>
+<section class="hero">
+<div>
+<div class="eyebrow">A POCKET GUIDE TO ART HISTORY</div>
+<h1>观看<span>，</span>
+<br>从词语开始。</h1>
+<p class="intro">艺术史不只是作品与年代的排列，也是一组帮助我们观看、描述和讨论图像的概念。这里收录一些入门关键词，邀你从一个词，进入更广阔的视觉世界。</p>
+</div>
+<aside class="hero-aside">
+<strong>如何使用这份词表</strong>点击词条阅读解释；用分类或搜索找到感兴趣的概念。每个词条都留有一个问题，帮助你把概念带回到具体作品中。</aside>
+</section>
+<section class="tools">
+<label class="search-wrap">
+<span>⌕</span>
+<input class="search" id="search" placeholder="搜索关键词、英文或释义…" autocomplete="off">
+</label>
+<nav class="filters" id="filters">
+</nav>
+<div class="count" id="count">
+</div>
+</section>
+<main class="layout">
+<section>
+<div class="section-head">
+<h2>关键词索引</h2>
+<span>KEYWORD INDEX / 01—13</span>
+</div>
+<div class="grid" id="grid">
+</div>
+</section>
+<aside class="detail" id="detail">
+</aside>
+</main>
+<footer>
+<span>FIELDNOTES　／　艺术史入门词汇</span>
+<span>概念总在变化，观看也是。</span>
+</footer>
+</div>
 <script>
 const terms=[
-{name:'再现',en:'Representation',cat:'图像与观看',summary:'艺术如何呈现、替代或建构我们所理解的现实？',body:'再现指图像、语言或其他符号呈现事物的方式。它并非一面透明的镜子：画什么、从哪里看、谁来观看，都会影响“现实”如何出现。艺术史常借这个概念追问图像与真实之间的关系。',ask:'这件作品把什么呈现为“真实”？又有哪些东西被排除在画面之外？'},
-{name:'凝视',en:'The Gaze',cat:'图像与观看',summary:'观看并非中性的动作，它也包含权力与位置。',body:'“凝视”不仅是用眼睛看，更涉及观看者与被观看者之间的关系。谁拥有观看的主动权？谁成为被观看的对象？这个概念让我们注意图像中的权力结构，也提醒我们反思自己观看作品的立场。',ask:'画面中谁在看，谁被看？作为观众的你处在什么位置？'},
-{name:'透视法',en:'Perspective',cat:'图像与观看',summary:'将空间组织成可被观看、测量的视觉系统。',body:'线性透视法通过汇聚线和消失点，在平面上制造深度感。文艺复兴时期它成为重要的绘画技法，也隐含一种特定的观看方式：空间仿佛围绕一个固定、单一的观看者展开。',ask:'作品把你安排在什么观看位置？换一个角度，空间还成立吗？'},
-{name:'图像志',en:'Iconography',cat:'图像与观看',summary:'辨认图像中的人物、物件、姿势与象征含义。',body:'图像志研究艺术作品中可辨认的主题、人物和象征物。例如圣徒的属性、神话人物的姿态，常能帮助我们判断作品讲述的故事。它让观看从“画了什么”开始，并进一步联系历史语境。',ask:'画面里哪些细节像是线索？它们可能指向什么故事或观念？'},
-{name:'风格',en:'Style',cat:'形式与材料',summary:'作品形式特征的组合，也是一种历史分类方式。',body:'风格通常指一件作品或一组作品在形式上的共同特征，如线条、色彩、构图和笔触。我们常用风格来描述艺术家的个人特征，或区分某一时期、地域的艺术。但风格标签也可能遮蔽作品之间的差异。',ask:'你用哪些具体的形式特征来判断这件作品的风格？'},
-{name:'媒介',en:'Medium',cat:'形式与材料',summary:'作品使用的材料、技术，以及它们带来的限制与可能。',body:'媒介既可以指颜料、画布、石材等物质材料，也可以指摄影、版画、录像等制作与传播方式。媒介并不只是承载内容的容器；材料的特性、制作流程和传播范围都会参与作品意义的形成。',ask:'如果把作品换一种材料或媒介，它还会表达同样的意思吗？'},
-{name:'构图',en:'Composition',cat:'形式与材料',summary:'画面中形状、色彩和空间关系的组织方式。',body:'构图是作品各个部分如何安排、彼此如何关联。平衡、重复、对称、留白和视觉重心等，都可以成为分析构图的入口。观察构图能帮助我们理解作品怎样引导视线、制造节奏或突出重点。',ask:'你的目光第一眼落在哪里？作品如何把你带向那里？'},
-{name:'现代性',en:'Modernity',cat:'历史与社会',summary:'与现代社会变迁相连的一组经验和观念。',body:'现代性不是一个单纯的年代名称，而是一组与城市化、工业化、科技发展和社会制度变化有关的历史经验。艺术中的现代性，常表现为对新生活、新媒介和传统秩序的回应与质疑。',ask:'这件作品回应了怎样的社会变化或新生活经验？'},
-{name:'赞助',en:'Patronage',cat:'历史与社会',summary:'出资、委托或支持艺术生产的制度与关系。',body:'在很长的艺术史中，艺术创作离不开委托人、教会、宫廷、政府或收藏家的支持。赞助关系会影响作品的题材、尺寸、用途和展示地点。研究赞助，可以帮助我们理解艺术怎样嵌入经济与社会权力。',ask:'谁委托或支持了这件作品？它原本为谁、在什么场合而作？'},
-{name:'博物馆',en:'Museum',cat:'历史与社会',summary:'保存、分类和展示艺术品的机构，也塑造观看方式。',body:'博物馆不只是中立存放艺术品的空间。它通过收藏、命名、分类和陈列，讲述关于历史、文化与价值的故事。今天的艺术史也会追问：哪些作品进入了博物馆？哪些声音长期缺席？',ask:'这件作品为什么会在这里展出？展签和周围的作品影响了你的理解吗？'},
-{name:'挪用',en:'Appropriation',cat:'历史与社会',summary:'借用既有图像或物件，并在新语境中重新赋义。',body:'挪用是艺术家有意引用、复制或改造已有图像、物件和视觉风格的做法。借用会让原作的含义与新的语境发生碰撞，也可能带来关于原创性、所有权、文化身份或权力的不安与讨论。',ask:'它借用了什么？放进新的语境后，意义发生了怎样的变化？'},
-{name:'观看',en:'Looking',cat:'图像与观看',summary:'一种可以练习的主动过程：停留、比较、提出问题。',body:'观看不只是接收图像信息。它受到我们的知识、经验、身体位置和观看习惯影响。慢下来，观察细节、比较差异，再提出问题，是一种可以培养的艺术史方法。不同的人也可能从同一件作品中看到不同的东西。',ask:'再多看十秒，你注意到什么刚才忽略的细节？'},
-{name:'美术考古',en:'Art Archaeology',cat:'历史与社会',summary:'结合考古材料与方法，研究古代美术遗物及其历史文化脉络。',body:'美术考古通常以考古发现的绘画、雕塑、器物、建筑遗迹等为重要材料，借助出土地点、层位、类型和相关文献，研究它们的年代、制作、用途与社会文化意义。它与美术史、考古学密切交叉；具体学科归属和定义，在学术讨论中并非完全一致。',ask:'这件美术遗物出自什么环境？它的出土位置和同出的物品，能告诉我们什么？'}];
-const cats=['全部','图像与观看','形式与材料','历史与社会'];let active='全部',query='',selected=terms[0];const grid=document.querySelector('#grid'),filters=document.querySelector('#filters');
-filters.innerHTML=cats.map((c,i)=>`<button class="filter ${i===0?'active':''}" data-cat="${c}">${c}</button>`).join('');
-function render(){const shown=terms.filter(t=>(active==='全部'||t.cat===active)&&(!query||[t.name,t.en,t.summary,t.body,t.cat].join(' ').toLowerCase().includes(query.toLowerCase())));document.querySelector('#count').textContent=`${String(shown.length).padStart(2,'0')} 个词条`;document.querySelector('.section-head span').textContent=`KEYWORD INDEX / ${String(shown.length).padStart(2,'0')} TERMS`;grid.innerHTML=shown.length?shown.map(t=>`<article class="card" data-name="${t.name}"><div class="card-top"><span class="category">${t.cat}</span><span class="num">${String(terms.indexOf(t)+1).padStart(2,'0')}</span></div><h3>${t.name}</h3><span class="english">${t.en}</span><p>${t.summary}</p></article>`).join(''):'<div class="empty">没有找到这个词条。换个关键词试试看。</div>';grid.querySelectorAll('.card').forEach(el=>el.onclick=()=>show(terms.find(t=>t.name===el.dataset.name)));}
-function show(t,openOnMobile=true){selected=t;const detail=document.querySelector('#detail');detail.innerHTML=`<button class="detail-close" type="button" aria-label="关闭释义">关闭 ×</button><div class="detail-label">A CLOSER LOOK　／　词条细读</div><h2>${t.name}</h2><div class="en">${t.en}</div><div class="category-line">${t.cat}</div><p>${t.body}</p><p class="question">${t.ask}</p><div class="hint">读完后，试着用自己的话描述它。</div>`;if(openOnMobile&&window.matchMedia('(max-width: 850px)').matches)document.body.classList.add('mobile-detail-open');}
-document.querySelector('#detail').addEventListener('click',e=>{if(e.target.closest('.detail-close'))document.body.classList.remove('mobile-detail-open')});document.addEventListener('keydown',e=>{if(e.key==='Escape')document.body.classList.remove('mobile-detail-open')});
-filters.onclick=e=>{if(!e.target.matches('button'))return;active=e.target.dataset.cat;filters.querySelectorAll('button').forEach(b=>b.classList.toggle('active',b===e.target));render()};document.querySelector('#search').oninput=e=>{query=e.target.value;render()};render();show(selected,false);
-</script></body></html>
+
+  {
+    name: '再现',
+    en: 'Representation',
+    cat: '图像与观看',
+    summary: '艺术如何呈现、替代或建构我们所理解的现实？',
+    body: '再现指图像、语言或其他符号呈现事物的方式。它并非一面透明的镜子：画什么、从哪里看、谁来观看，都会影响“现实”如何出现。艺术史常借这个概念追问图像与真实之间的关系。',
+    ask: '这件作品把什么呈现为“真实”？又有哪些东西被排除在画面之外？'
+  },
+  {
+    name: '凝视',
+    en: 'The Gaze',
+    cat: '图像与观看',
+    summary: '观看并非中性的动作，它也包含权力与位置。',
+    body: '“凝视”不仅是用眼睛看，更涉及观看者与被观看者之间的关系。谁拥有观看的主动权？谁成为被观看的对象？这个概念让我们注意图像中的权力结构，也提醒我们反思自己观看作品的立场。',
+    ask: '画面中谁在看，谁被看？作为观众的你处在什么位置？'
+  },
+  {
+    name: '透视法',
+    en: 'Perspective',
+    cat: '图像与观看',
+    summary: '将空间组织成可被观看、测量的视觉系统。',
+    body: '线性透视法通过汇聚线和消失点，在平面上制造深度感。文艺复兴时期它成为重要的绘画技法，也隐含一种特定的观看方式：空间仿佛围绕一个固定、单一的观看者展开。',
+    ask: '作品把你安排在什么观看位置？换一个角度，空间还成立吗？'
+  },
+  {
+    name: '图像志',
+    en: 'Iconography',
+    cat: '图像与观看',
+    summary: '辨认图像中的人物、物件、姿势与象征含义。',
+    body: '图像志研究艺术作品中可辨认的主题、人物和象征物。例如圣徒的属性、神话人物的姿态，常能帮助我们判断作品讲述的故事。它让观看从“画了什么”开始，并进一步联系历史语境。',
+    ask: '画面里哪些细节像是线索？它们可能指向什么故事或观念？'
+  },
+  {
+    name: '风格',
+    en: 'Style',
+    cat: '形式与材料',
+    summary: '作品形式特征的组合，也是一种历史分类方式。',
+    body: '风格通常指一件作品或一组作品在形式上的共同特征，如线条、色彩、构图和笔触。我们常用风格来描述艺术家的个人特征，或区分某一时期、地域的艺术。但风格标签也可能遮蔽作品之间的差异。',
+    ask: '你用哪些具体的形式特征来判断这件作品的风格？'
+  },
+  {
+    name: '媒介',
+    en: 'Medium',
+    cat: '形式与材料',
+    summary: '作品使用的材料、技术，以及它们带来的限制与可能。',
+    body: '媒介既可以指颜料、画布、石材等物质材料，也可以指摄影、版画、录像等制作与传播方式。媒介并不只是承载内容的容器；材料的特性、制作流程和传播范围都会参与作品意义的形成。',
+    ask: '如果把作品换一种材料或媒介，它还会表达同样的意思吗？'
+  },
+  {
+    name: '构图',
+    en: 'Composition',
+    cat: '形式与材料',
+    summary: '画面中形状、色彩和空间关系的组织方式。',
+    body: '构图是作品各个部分如何安排、彼此如何关联。平衡、重复、对称、留白和视觉重心等，都可以成为分析构图的入口。观察构图能帮助我们理解作品怎样引导视线、制造节奏或突出重点。',
+    ask: '你的目光第一眼落在哪里？作品如何把你带向那里？'
+  },
+  {
+    name: '现代性',
+    en: 'Modernity',
+    cat: '历史与社会',
+    summary: '与现代社会变迁相连的一组经验和观念。',
+    body: '现代性不是一个单纯的年代名称，而是一组与城市化、工业化、科技发展和社会制度变化有关的历史经验。艺术中的现代性，常表现为对新生活、新媒介和传统秩序的回应与质疑。',
+    ask: '这件作品回应了怎样的社会变化或新生活经验？'
+  },
+  {
+    name: '赞助',
+    en: 'Patronage',
+    cat: '历史与社会',
+    summary: '出资、委托或支持艺术生产的制度与关系。',
+    body: '在很长的艺术史中，艺术创作离不开委托人、教会、宫廷、政府或收藏家的支持。赞助关系会影响作品的题材、尺寸、用途和展示地点。研究赞助，可以帮助我们理解艺术怎样嵌入经济与社会权力。',
+    ask: '谁委托或支持了这件作品？它原本为谁、在什么场合而作？'
+  },
+  {
+    name: '博物馆',
+    en: 'Museum',
+    cat: '历史与社会',
+    summary: '保存、分类和展示艺术品的机构，也塑造观看方式。',
+    body: '博物馆不只是中立存放艺术品的空间。它通过收藏、命名、分类和陈列，讲述关于历史、文化与价值的故事。今天的艺术史也会追问：哪些作品进入了博物馆？哪些声音长期缺席？',
+    ask: '这件作品为什么会在这里展出？展签和周围的作品影响了你的理解吗？'
+  },
+  {
+    name: '挪用',
+    en: 'Appropriation',
+    cat: '历史与社会',
+    summary: '借用既有图像或物件，并在新语境中重新赋义。',
+    body: '挪用是艺术家有意引用、复制或改造已有图像、物件和视觉风格的做法。借用会让原作的含义与新的语境发生碰撞，也可能带来关于原创性、所有权、文化身份或权力的不安与讨论。',
+    ask: '它借用了什么？放进新的语境后，意义发生了怎样的变化？'
+  },
+  {
+    name: '观看',
+    en: 'Looking',
+    cat: '图像与观看',
+    summary: '一种可以练习的主动过程：停留、比较、提出问题。',
+    body: '观看不只是接收图像信息。它受到我们的知识、经验、身体位置和观看习惯影响。慢下来，观察细节、比较差异，再提出问题，是一种可以培养的艺术史方法。不同的人也可能从同一件作品中看到不同的东西。',
+    ask: '再多看十秒，你注意到什么刚才忽略的细节？'
+  },
+  {
+    name: '美术考古',
+    en: 'Art Archaeology',
+    cat: '历史与社会',
+    summary: '结合考古材料与方法，研究古代美术遗物及其历史文化脉络。',
+    body: '美术考古通常以考古发现的绘画、雕塑、器物、建筑遗迹等为重要材料，借助出土地点、层位、类型和相关文献，研究它们的年代、制作、用途与社会文化意义。它与美术史、考古学密切交叉；具体学科归属和定义，在学术讨论中并非完全一致。',
+    ask: '这件美术遗物出自什么环境？它的出土位置和同出的物品，能告诉我们什么？'
+  }
+];
+const cats = ['全部', '图像与观看', '形式与材料', '历史与社会'];
+let active = '全部';
+let query = '';
+let selected = terms[0];
+
+const grid = document.querySelector('#grid');
+const filters = document.querySelector('#filters');
+
+filters.innerHTML = cats
+  .map((category, index) => `
+    <button class="filter ${index === 0 ? 'active' : ''}" data-cat="${category}">
+      ${category}
+    </button>
+  `)
+  .join('');
+
+function render() {
+  const shown = terms.filter((term) => {
+    const matchesCategory = active === '全部' || term.cat === active;
+    const searchableText = [
+      term.name,
+      term.en,
+      term.summary,
+      term.body,
+      term.cat,
+    ].join(' ').toLowerCase();
+    const matchesQuery = !query || searchableText.includes(query.toLowerCase());
+
+    return matchesCategory && matchesQuery;
+  });
+
+  document.querySelector('#count').textContent =
+    `${String(shown.length).padStart(2, '0')} 个词条`;
+  document.querySelector('.section-head span').textContent =
+    `KEYWORD INDEX / ${String(shown.length).padStart(2, '0')} TERMS`;
+
+  grid.innerHTML = shown.length
+    ? shown.map((term) => `
+        <article class="card" data-name="${term.name}">
+          <div class="card-top">
+            <span class="category">${term.cat}</span>
+            <span class="num">${String(terms.indexOf(term) + 1).padStart(2, '0')}</span>
+          </div>
+          <h3>${term.name}</h3>
+          <span class="english">${term.en}</span>
+          <p>${term.summary}</p>
+        </article>
+      `).join('')
+    : '<div class="empty">没有找到这个词条。换个关键词试试看。</div>';
+
+  grid.querySelectorAll('.card').forEach((card) => {
+    card.onclick = () => {
+      const term = terms.find((item) => item.name === card.dataset.name);
+      show(term);
+    };
+  });
+}
+
+function show(term, openOnMobile = true) {
+  selected = term;
+  const detail = document.querySelector('#detail');
+
+  detail.innerHTML = `
+    <button class="detail-close" type="button" aria-label="关闭释义">关闭 ×</button>
+    <div class="detail-label">A CLOSER LOOK　／　词条细读</div>
+    <h2>${term.name}</h2>
+    <div class="en">${term.en}</div>
+    <div class="category-line">${term.cat}</div>
+    <p>${term.body}</p>
+    <p class="question">${term.ask}</p>
+    <div class="hint">读完后，试着用自己的话描述它。</div>
+  `;
+
+  if (openOnMobile && window.matchMedia('(max-width: 850px)').matches) {
+    document.body.classList.add('mobile-detail-open');
+  }
+}
+
+document.querySelector('#detail').addEventListener('click', (event) => {
+  if (event.target.closest('.detail-close')) {
+    document.body.classList.remove('mobile-detail-open');
+  }
+});
+
+document.addEventListener('keydown', (event) => {
+  if (event.key === 'Escape') {
+    document.body.classList.remove('mobile-detail-open');
+  }
+});
+
+filters.onclick = (event) => {
+  if (!event.target.matches('button')) return;
+
+  active = event.target.dataset.cat;
+  filters.querySelectorAll('button').forEach((button) => {
+    button.classList.toggle('active', button === event.target);
+  });
+  render();
+};
+
+document.querySelector('#search').oninput = (event) => {
+  query = event.target.value;
+  render();
+};
+
+render();
+show(selected, false);
+</script></body>
+</html>
